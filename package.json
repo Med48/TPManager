@@ -1,0 +1,20 @@
+{
+  "name": "tpmanager-fullstack",
+  "version": "1.0.0",
+  "description": "Système de gestion des TP et notes d'étudiants",
+  "scripts": {
+    "dev": "docker-compose up",
+    "build": "docker-compose build",
+    "down": "docker-compose down",
+    "logs": "docker-compose logs -f",
+    "backend:dev": "cd backend && python run.py",
+    "frontend:dev": "cd frontend && npm run dev",
+    "db:setup": "cd backend && alembic upgrade head",
+    "db:migration": "cd backend && alembic revision --autogenerate -m",
+    "test:backend": "cd backend && pytest",
+    "test:frontend": "cd frontend && npm test"
+  },
+  "keywords": ["education", "tp", "notes", "fastapi", "react"],
+  "author": "TPManager Team",
+  "license": "MIT"
+}
